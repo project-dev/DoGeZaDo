@@ -8,6 +8,10 @@ ABC(Android Bazaar and Conference) 2014 SpringのEPSON Moverioのアプリコン
 
 開発は3名で行いました。
 
+# Update
+2026/12/12 Flutterに変換
+
+
 ----
 **Translated into English using "Google Translate".**
 
