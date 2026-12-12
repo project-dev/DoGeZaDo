@@ -222,3 +222,21 @@ pip-log.txt
 
 #Mr Developer
 .mr.developer.cfg
+
+#################
+## Flutter / Dart
+#################
+
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+.flutter-plugins-dependencies
+.metadata
+/build/
+app.*.symbols
+app.*.map.json
+doc/api/
+*.flutter-plugins
+*.flutter-plugins-dependencies
+
